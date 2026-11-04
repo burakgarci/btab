@@ -1,3 +1,7 @@
+   > **⚠️ This project has moved.** Sade New Tab is now **Flit New Tab** — a full rewrite.
+   > New repository: https://github.com/burakgarci/flit-new-tab
+   > This repository is archived and no longer maintained.
+   
 ## **btab: A Simple New Tab Extension for Google Chrome**
 
 ### Overview
